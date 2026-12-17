@@ -15,8 +15,8 @@ header {
 
 header h1 {
     display: inline-block;
-    background-color: cornflowerblue;
-    border: 40px solid firebrick;
+    background-color: white;
+    border: 10px solid firebrick;
     border-radius: 80px;
     padding: 15px 30px;
     margin: 0 0 15px 0;
